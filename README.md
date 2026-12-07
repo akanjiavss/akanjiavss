@@ -1,16 +1,36 @@
-## Hi there 👋
+```markdown
+# Hi, I'm Akanji 👋
 
-<!--
-**akanjiavss/akanjiavss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Embedded Systems Engineer at AVSS**
 
-Here are some ideas to get you started:
+I design and develop reliable embedded software that connects hardware, firmware, and real-world systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Focus Areas
+
+- Embedded firmware development
+- Microcontroller programming
+- Hardware–software integration
+- Real-time systems
+- Sensors and communication protocols
+- Debugging and performance optimization
+
+## 🛠️ Tools & Technologies
+
+- C / C++
+- Embedded Linux
+- Microcontrollers and SoC platforms
+- UART, SPI, I²C, CAN
+- RTOS
+- Git and GitHub
+- Oscilloscopes and logic analyzers
+
+## 🚀 About Me
+
+I enjoy solving challenging engineering problems and building efficient, dependable systems from the circuit level to production-ready software.
+
+## 📫 Connect
+
+- GitHub: [@akanjiavss](https://github.com/akanjiavss)
+
+> Building dependable systems, one line of firmware at a time.
+```
