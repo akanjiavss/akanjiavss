@@ -1,4 +1,3 @@
-```markdown
 # Hi, I'm Akanji 👋
 
 **Embedded Systems Engineer at AVSS**
@@ -33,4 +32,3 @@ I enjoy solving challenging engineering problems and building efficient, dependa
 - GitHub: [@akanjiavss](https://github.com/akanjiavss)
 
 > Building dependable systems, one line of firmware at a time.
-```
